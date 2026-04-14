@@ -1,19 +1,30 @@
-# Julian He
+<p align="center">
+  <a href="https://hadeshecc.github.io/">
+    <img src="./assets/site-preview.png" alt="Julian He interactive homepage preview" width="100%">
+  </a>
+</p>
 
-*per aspera ad astra*
+<p align="center">
+  <sub>AGENTIC RESEARCHER / GRAPH SYSTEMS / NETWORK SCIENCE</sub>
+</p>
 
-Interactive homepage: [hadeshecc.github.io](https://hadeshecc.github.io/)
+<h1 align="center">Julian He</h1>
 
-I work on:
+<p align="center"><i>per aspera ad astra</i></p>
 
-- Large Language Models
-- Graph Algorithms
-- Multi-agent Systems
-- Graph Reasoning
-- Complex Networks
-- Community Detection
+<p align="center">
+  Interactive homepage and research hub focused on large language models, graph intelligence,
+  multi-agent systems, and complex networks.
+</p>
 
-Contact:
+<p align="center">
+  <a href="https://hadeshecc.github.io/">Live Site</a>
+  |
+  <a href="https://github.com/HadesHecc">GitHub</a>
+  |
+  <a href="mailto:906561172@qq.com">Email</a>
+</p>
 
-- GitHub: [@HadesHecc](https://github.com/HadesHecc)
-- Email: [906561172@qq.com](mailto:906561172@qq.com)
+<p align="center">
+  Large Language Models | Graph Algorithms | Multi-agent Systems | Graph Reasoning | Complex Networks | Community Detection
+</p>
